@@ -1,0 +1,5 @@
+flask
+pytesseract
+face_recognition
+dlib
+opencv-python
